@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Revive Physiotherapy — Park Medical Centre, Nairobi</title>
+<meta name="description" content="Revive Physiotherapy Clinic & Rehab Centre, Park Medical Centre, Parklands, Nairobi. Specialist physiotherapy and rehabilitation. Rated 4.9 stars. Book your assessment today."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --sage:    #4a7c6e;
+  --sage-d:  #3a6358;
+  --sage-dd: #2c4d45;
+  --sage-l:  #6a9c8e;
+  --sage-xl: #8dbdaf;
+  --sage-2:  #e8f0ed;
+  --sage-3:  #f2f7f5;
+  --warm:    #f9f5ef;
+  --warm-2:  #f0e9df;
+  --warm-3:  #e6dcd0;
+  --clay:    #b87c5a;
+  --clay-l:  #d4986e;
+  --ink:     #1c2e28;
+  --ink-2:   #2a3f37;
+  --slate:   #5a6f68;
+  --mist:    #8a9e96;
+  --border:  rgba(74,124,110,.12);
+  --font-h:  'Cormorant Garamond', serif;
+  --font-b:  'Inter', sans-serif;
+  --ease:    cubic-bezier(.4,0,.2,1);
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-b);background:var(--warm);color:var(--ink);line-height:1.7;overflow-x:hidden}
+::selection{background:var(--sage);color:#fff}
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-thumb{background:var(--sage);border-radius:2px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.container{max-width:1120px;margin:0 auto;padding:0 40px}
+.sp{padding:100px 0}
+.fu{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.fu.vis{opacity:1;transform:translateY(0)}
+.fu.d1{transition-delay:.12s}.fu.d2{transition-delay:.22s}.fu.d3{transition-delay:.32s}
+
+.btn-sage{display:inline-flex;align-items:center;gap:8px;background:var(--sage);color:#fff;padding:14px 30px;font-family:var(--font-b);font-size:13px;font-weight:600;border:none;cursor:pointer;border-radius:3px;transition:background .2s,transform .2s;text-decoration:none}
+.btn-sage:hover{background:var(--sage-d);transform:translateY(-2px)}
+.btn-outline{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--sage);border:1.5px solid var(--sage);padding:13px 28px;font-family:var(--font-b);font-size:13px;font-weight:600;cursor:pointer;border-radius:3px;transition:all .2s;text-decoration:none}
+.btn-outline:hover{background:var(--sage);color:#fff}
+.btn-warm{display:inline-flex;align-items:center;gap:8px;background:var(--warm);color:var(--sage-dd);padding:14px 30px;font-family:var(--font-b);font-size:13px;font-weight:600;border:none;cursor:pointer;border-radius:3px;transition:background .2s;text-decoration:none}
+.btn-warm:hover{background:var(--sage-3)}
+.btn-outline-warm{display:inline-flex;align-items:center;gap:8px;background:transparent;color:rgba(249,245,239,.9);border:1.5px solid rgba(249,245,239,.3);padding:13px 28px;font-family:var(--font-b);font-size:13px;font-weight:600;cursor:pointer;border-radius:3px;transition:all .2s;text-decoration:none}
+.btn-outline-warm:hover{background:rgba(249,245,239,.1);border-color:rgba(249,245,239,.6)}
+
+.eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.ey-line{width:20px;height:1.5px;background:var(--clay);flex-shrink:0;border-radius:1px}
+.ey-txt{font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--clay)}
+.sec-h2{font-family:var(--font-h);font-size:clamp(36px,4.5vw,56px);font-weight:600;line-height:1.08;color:var(--ink);margin-bottom:14px}
+.sec-h2 em{font-style:italic;color:var(--sage)}
+.sec-p{color:var(--slate);font-size:15px;font-weight:400;max-width:480px;line-height:1.9}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:300;transition:background .3s,box-shadow .3s}
+nav.solid{background:rgba(249,245,239,.97);backdrop-filter:blur(16px);box-shadow:0 1px 24px rgba(28,46,40,.07)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:70px}
+.nav-logo{cursor:pointer;text-decoration:none}
+.nl-main{font-family:var(--font-h);font-size:24px;font-weight:600;color:#fff;line-height:1;letter-spacing:.5px}
+nav.solid .nl-main{color:var(--ink)}
+.nl-sub{font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.55);margin-top:3px}
+nav.solid .nl-sub{color:var(--sage)}
+.nav-links{display:flex;align-items:center;list-style:none}
+.nav-links a{padding:0 18px;height:70px;display:flex;align-items:center;font-size:13px;font-weight:500;color:rgba(255,255,255,.65);text-decoration:none;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;cursor:pointer}
+nav.solid .nav-links a{color:var(--slate)}
+.nav-links a:hover,.nav-links a.active{color:var(--sage);border-bottom-color:var(--sage)}
+nav.solid .nav-links a:hover,nav.solid .nav-links a.active{color:var(--sage)}
+.hbg{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none}
+.hbg span{display:block;width:22px;height:1.5px;background:#fff;border-radius:1px}
+nav.solid .hbg span{background:var(--ink)}
+
+#app{transition:opacity .2s}
+#app.fading{opacity:0}
+
+footer{background:var(--sage-dd);padding:64px 0 0}
+.ft-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;padding-bottom:48px}
+.ft-logo-name{font-family:var(--font-h);font-size:24px;font-weight:600;color:#fff}
+.ft-logo-tag{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--sage-xl);margin-top:4px}
+.ft-desc{color:rgba(255,255,255,.45);font-size:13px;line-height:1.8;margin-top:14px;max-width:240px}
+.ft-col h4{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--sage-xl);margin-bottom:16px;font-weight:600}
+.ft-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.ft-col a,.ft-col li{color:rgba(255,255,255,.4);font-size:13px;font-weight:300;text-decoration:none;cursor:pointer;transition:color .2s}
+.ft-col a:hover{color:var(--sage-xl)}
+.ft-bot{border-top:1px solid rgba(255,255,255,.07);padding:20px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.ft-bot p{color:rgba(255,255,255,.25);font-size:12px}
+.ft-credit{color:rgba(74,124,110,.4)!important}
+
+.fg{display:flex;flex-direction:column;gap:5px;margin-bottom:14px}
+.fg label{font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--slate)}
+.fg input,.fg select,.fg textarea{background:#fff;border:1.5px solid var(--border);color:var(--ink);padding:12px 16px;font-family:var(--font-b);font-size:14px;border-radius:4px;outline:none;transition:border-color .2s}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--sage)}
+.fg textarea{resize:vertical}
+.fr2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+
+@media(max-width:1024px){.ft-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){
+  .nav-links,.nav-bk{display:none}
+  .hbg{display:flex}
+  nav.open .nav-links{display:flex;flex-direction:column;position:absolute;top:70px;left:0;right:0;background:var(--warm);border-bottom:1px solid var(--border);padding:8px 0;gap:0}
+  nav.open .nav-links a{height:46px;padding-left:24px;color:var(--slate);border-bottom:1px solid var(--border)}
+  .fr2{grid-template-columns:1fr}
+  .ft-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="container nav-inner">
+    <div class="nav-logo" onclick="go('home')">
+      <div class="nl-main">Revive</div>
+      <div class="nl-sub">Physiotherapy & Rehab · Nairobi</div>
+    </div>
+    <ul class="nav-links">
+      <li><a onclick="go('home')">Home</a></li>
+      <li><a onclick="go('services')">Services</a></li>
+      <li><a onclick="go('about')">About</a></li>
+      <li><a onclick="go('contact')">Book Assessment</a></li>
+    </ul>
+    <button class="btn-sage nav-bk" onclick="go('contact')" style="font-size:12px;padding:11px 22px">Book Assessment</button>
+    <button class="hbg" id="hbg"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<div id="app"></div>
+
+<!-- ═══ HOME ═══ -->
+<template id="t-home">
+<style>
+.hero{min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr;overflow:hidden;position:relative}
+.hero-left{background:var(--sage-dd);padding:130px 0 80px;display:flex;align-items:center;position:relative;overflow:hidden}
+.hero-left::before{content:'';position:absolute;top:-20%;right:-15%;width:70%;height:140%;background:radial-gradient(ellipse,rgba(138,189,175,.08) 0%,transparent 60%)}
+.hero-left::after{content:'';position:absolute;bottom:10%;left:5%;width:40%;height:40%;background:radial-gradient(ellipse,rgba(184,124,90,.06) 0%,transparent 60%)}
+.hero-left-con{position:relative;z-index:1;padding:0 0 0 calc((100vw - 1120px)/2 + 40px);max-width:calc((100vw - 1120px)/2 + 40px + 560px)}
+.hero-rating{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);padding:7px 16px;border-radius:50px;margin-bottom:28px}
+.hr-stars{color:var(--clay-l);font-size:12px}
+.hr-txt{font-size:11px;font-weight:600;color:rgba(255,255,255,.75);letter-spacing:.5px}
+.hero h1{font-family:var(--font-h);font-size:clamp(48px,5.5vw,72px);font-weight:600;color:#fff;line-height:1.0;margin-bottom:20px}
+.hero h1 em{font-style:italic;color:var(--sage-xl)}
+.hero-sub{color:rgba(255,255,255,.65);font-size:16px;font-weight:400;line-height:1.9;max-width:420px;margin-bottom:36px}
+.hero-acts{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:48px}
+.hero-trust{display:flex;flex-direction:column;gap:12px;border-top:1px solid rgba(255,255,255,.1);padding-top:32px}
+.ht-item{display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(255,255,255,.6);font-weight:400}
+.ht-check{width:20px;height:20px;border-radius:50%;background:rgba(138,189,175,.2);display:flex;align-items:center;justify-content:center;font-size:10px;color:var(--sage-xl);flex-shrink:0;font-weight:700}
+.hero-right{position:relative;overflow:hidden}
+.hero-right img{filter:brightness(.75) saturate(.85)}
+.hero-right::before{content:'';position:absolute;left:0;top:0;bottom:0;width:80px;background:linear-gradient(to right,var(--sage-dd),transparent);z-index:1}
+.hero-card{position:absolute;bottom:48px;left:40px;background:#fff;padding:20px 24px;border-radius:8px;box-shadow:0 8px 32px rgba(28,46,40,.2);z-index:2;max-width:240px}
+.hcrd-head{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.hcrd-dot{width:10px;height:10px;border-radius:50%;background:#4ade80}
+.hcrd-status{font-size:12px;font-weight:600;color:var(--ink)}
+.hcrd-name{font-family:var(--font-h);font-size:18px;font-weight:600;color:var(--ink);margin-bottom:4px}
+.hcrd-role{font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--sage)}
+.hcrd-review{font-size:12px;color:var(--slate);font-style:italic;margin-top:10px;line-height:1.6;padding-top:10px;border-top:1px solid var(--border)}
+
+/* conditions */
+.cond-strip{background:#fff;display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background-color:var(--border)}
+.cs-item{background:#fff;padding:24px 20px;text-align:center;transition:background .2s;cursor:pointer;border-top:2px solid transparent;transition:all .2s}
+.cs-item:hover{background:var(--sage-3);border-top-color:var(--sage)}
+.cs-icon{font-size:26px;margin-bottom:8px}
+.cs-name{font-size:12px;font-weight:600;color:var(--ink)}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:0;overflow:hidden}
+.split-img{overflow:hidden;position:relative;min-height:480px}
+.split-img img{transition:transform .6s}
+.split-img:hover img{transform:scale(1.03)}
+.split-content{padding:72px 64px;display:flex;flex-direction:column;justify-content:center}
+.split-content.r{background:var(--sage-dd)}
+.split-content.l{background:var(--warm-2)}
+
+/* team */
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tc{background:#fff;border:1.5px solid var(--border);border-radius:8px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.tc:hover{transform:translateY(-4px);box-shadow:0 8px 32px rgba(28,46,40,.08)}
+.tc-photo{height:260px;overflow:hidden}
+.tc-photo img{transition:transform .5s;filter:saturate(.85)}
+.tc:hover .tc-photo img{transform:scale(1.04)}
+.tc-body{padding:20px 22px}
+.tc-name{font-family:var(--font-h);font-size:22px;font-weight:600;color:var(--ink);margin-bottom:3px}
+.tc-role{font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--sage)}
+.tc-bio{font-size:13px;color:var(--slate);font-weight:400;line-height:1.65;margin-top:8px}
+
+/* testimonials */
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.test-card{background:#fff;border:1.5px solid var(--border);padding:28px;border-radius:8px}
+.test-stars{color:var(--clay);font-size:12px;letter-spacing:1px;margin-bottom:12px}
+.test-txt{font-family:var(--font-h);font-size:16px;font-style:italic;color:var(--ink);line-height:1.75;margin-bottom:18px;font-weight:400}
+.test-name{font-size:13px;font-weight:600;color:var(--ink)}
+.test-cond{font-size:11px;color:var(--sage);font-weight:600;letter-spacing:.5px;text-transform:uppercase;margin-top:3px}
+
+/* cta */
+.cta{background:var(--sage-dd);padding:100px 0;text-align:center;position:relative;overflow:hidden}
+.cta::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(138,189,175,.1) 0%,transparent 60%)}
+
+@media(max-width:1024px){
+  .hero{grid-template-columns:1fr}
+  .hero-right{min-height:380px}
+  .hero-left-con{padding:0 40px}
+  .hero-right::before{display:none}
+  .hero-card{left:24px;bottom:24px}
+  .cond-strip{grid-template-columns:repeat(3,1fr)}
+  .split{grid-template-columns:1fr}
+  .split-img{min-height:300px}
+  .team-grid{grid-template-columns:1fr 1fr}
+  .test-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .cond-strip{grid-template-columns:1fr 1fr}
+  .team-grid{grid-template-columns:1fr}
+  .test-grid{grid-template-columns:1fr}
+  .split-content{padding:44px 28px}
+}
+</style>
+
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-left-con">
+      <div class="hero-rating"><div class="hr-stars">★★★★★</div><div class="hr-txt">4.9 · 122 Google Reviews</div></div>
+      <h1>Physiotherapy that<br/>brings you back to<br/><em>your best self.</em></h1>
+      <p class="hero-sub">Revive Physiotherapy Clinic & Rehab Centre — specialist therapy for pain relief, injury rehabilitation, stroke recovery, and long-term wellness. At Park Medical Centre, Parklands.</p>
+      <div class="hero-acts">
+        <button class="btn-sage" onclick="go('contact')">Book an Assessment →</button>
+        <button class="btn-outline-warm" onclick="go('services')">Our Services</button>
+      </div>
+      <div class="hero-trust">
+        <div class="ht-item"><div class="ht-check">✓</div>Personalised treatment for every patient</div>
+        <div class="ht-item"><div class="ht-check">✓</div>Modern, well-equipped clinic at Park Medical Centre</div>
+        <div class="ht-item"><div class="ht-check">✓</div>Globally trained, compassionate therapists</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900&q=85&fit=crop" alt="Physiotherapy treatment"/>
+    <div class="hero-card">
+      <div class="hcrd-head"><div class="hcrd-dot"></div><div class="hcrd-status">Accepting new patients</div></div>
+      <div class="hcrd-name">Dr. Riddhi</div>
+      <div class="hcrd-role">Senior Physiotherapist</div>
+      <div class="hcrd-review">"I can't recommend Revive enough. Dr. Riddhi is fantastic — patient, knowledgeable, and genuinely caring." — Verified Patient</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONDITIONS STRIP -->
+<div class="cond-strip fu">
+  <div class="cs-item"><div class="cs-icon">🦴</div><div class="cs-name">Back & Neck Pain</div></div>
+  <div class="cs-item"><div class="cs-icon">⚡</div><div class="cs-name">Sports Injuries</div></div>
+  <div class="cs-item"><div class="cs-icon">🧠</div><div class="cs-name">Stroke Rehab</div></div>
+  <div class="cs-item"><div class="cs-icon">🦽</div><div class="cs-name">Post-Surgery</div></div>
+  <div class="cs-item"><div class="cs-icon">💗</div><div class="cs-name">Cardiac Rehab</div></div>
+</div>
+
+<!-- ABOUT SPLIT -->
+<div class="split">
+  <div class="split-img fu"><img loading="lazy" src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=900&q=80&fit=crop" alt="Revive clinic"/></div>
+  <div class="split-content l fu d1">
+    <div class="eyebrow"><div class="ey-line"></div><div class="ey-txt">About Revive</div></div>
+    <h2 class="sec-h2">More than recovery.<br/><em>Transformation.</em></h2>
+    <p class="sec-p" style="margin-bottom:16px">Revive Physiotherapy Clinic is located on the 3rd floor of Park Medical Centre, Parklands — one of Nairobi's most trusted medical facilities. Our team of globally trained physiotherapists delivers specialist care that genuinely changes lives.</p>
+    <p class="sec-p" style="margin-bottom:28px">We don't believe in generic protocols. Every patient receives a thorough assessment, a clear diagnosis, and a personalised rehabilitation plan built around their specific needs and goals.</p>
+    <button class="btn-sage" onclick="go('about')">Meet Our Team →</button>
+  </div>
+</div>
+
+<!-- REVERSE SPLIT -->
+<div class="split" style="flex-direction:row-reverse">
+  <div class="split-content r fu">
+    <div class="eyebrow"><div class="ey-line" style="background:var(--sage-xl)"></div><div class="ey-txt" style="color:var(--sage-xl)">Our Approach</div></div>
+    <h2 class="sec-h2" style="color:#fff">A truly <em style="color:var(--sage-xl)">personalised</em><br/>treatment plan</h2>
+    <p style="color:rgba(255,255,255,.7);font-size:15px;line-height:1.9;margin-bottom:28px">At Revive, every patient is seen as an individual. Before any treatment begins, we conduct a thorough assessment to understand the root cause — not just the symptoms. Then we design a specific programme just for you, with measurable targets and regular progress reviews.</p>
+    <div style="display:flex;flex-direction:column;gap:16px;margin-bottom:32px">
+      <div style="display:flex;gap:12px;align-items:flex-start">
+        <div style="width:26px;height:26px;border-radius:50%;background:rgba(138,189,175,.25);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--sage-xl);flex-shrink:0;font-weight:700">✓</div>
+        <div style="font-size:14px;color:rgba(255,255,255,.75);font-weight:400">Full assessment before any treatment begins</div>
+      </div>
+      <div style="display:flex;gap:12px;align-items:flex-start">
+        <div style="width:26px;height:26px;border-radius:50%;background:rgba(138,189,175,.25);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--sage-xl);flex-shrink:0;font-weight:700">✓</div>
+        <div style="font-size:14px;color:rgba(255,255,255,.75);font-weight:400">Bespoke rehabilitation programme for each patient</div>
+      </div>
+      <div style="display:flex;gap:12px;align-items:flex-start">
+        <div style="width:26px;height:26px;border-radius:50%;background:rgba(138,189,175,.25);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--sage-xl);flex-shrink:0;font-weight:700">✓</div>
+        <div style="font-size:14px;color:rgba(255,255,255,.75);font-weight:400">Regular progress reviews so you see your recovery</div>
+      </div>
+      <div style="display:flex;gap:12px;align-items:flex-start">
+        <div style="width:26px;height:26px;border-radius:50%;background:rgba(138,189,175,.25);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--sage-xl);flex-shrink:0;font-weight:700">✓</div>
+        <div style="font-size:14px;color:rgba(255,255,255,.75);font-weight:400">Modern equipment, clean and welcoming environment</div>
+      </div>
+    </div>
+    <button class="btn-warm" style="background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25)" onclick="go('contact')">Book Assessment →</button>
+  </div>
+  <div class="split-img fu d1"><img loading="lazy" src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=900&q=80&fit=crop" alt="Treatment session"/></div>
+</div>
+
+<!-- TESTIMONIALS -->
+<section class="sp" style="background:var(--sage-3)">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:48px" class="fu">
+      <div class="eyebrow" style="justify-content:center"><div class="ey-line"></div><div class="ey-txt">Patient Stories</div></div>
+      <h2 class="sec-h2" style="text-align:center">The results speak<br/><em>for themselves</em></h2>
+    </div>
+    <div class="test-grid">
+      <div class="test-card fu"><div class="test-stars">★★★★★</div><p class="test-txt">"Really glad I was recommended Revive. Dr Riddhi is fantastic — patient, answered all my many questions in detail. The staff have incredible technical knowledge. I was in low spirits when I started; I left transformed."</p><div class="test-name">Verified Patient</div><div class="test-cond">Musculoskeletal Rehab</div></div>
+      <div class="test-card fu d1"><div class="test-stars">★★★★★</div><p class="test-txt">"My wife needed physical therapy after cardiac surgery. Revive listened carefully and set up a very specific plan for her recovery. We believe they are providing the ideal personal treatment. We heartily recommend."</p><div class="test-name">Verified Patient</div><div class="test-cond">Cardiac Rehabilitation</div></div>
+      <div class="test-card fu d2"><div class="test-stars">★★★★★</div><p class="test-txt">"Amazing experience! Riddhi and Michelle are incredibly friendly, professional and genuinely caring. I noticed real improvement. The clinic has a welcoming atmosphere. Highly recommended."</p><div class="test-name">Verified Patient</div><div class="test-cond">Post-Surgery Recovery</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta">
+  <div class="container" style="position:relative;z-index:1;text-align:center" class="fu">
+    <div class="eyebrow" style="justify-content:center"><div class="ey-line" style="background:var(--sage-xl)"></div><div class="ey-txt" style="color:var(--sage-xl)">Begin Your Recovery</div></div>
+    <h2 style="font-family:var(--font-h);font-size:clamp(40px,5.5vw,64px);font-weight:600;color:#fff;margin:12px 0 16px;line-height:1">You deserve to feel<br/><em style="color:var(--sage-xl)">like yourself again.</em></h2>
+    <p style="color:rgba(255,255,255,.65);font-size:16px;max-width:460px;margin:0 auto 36px;line-height:1.9">Book your initial assessment at Revive Physiotherapy. We'll identify what's limiting you and build a clear path back to full health.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+      <button class="btn-warm" style="background:#fff;color:var(--sage-dd)" onclick="go('contact')">Book an Assessment →</button>
+      <a href="tel:+254112771515" class="btn-outline-warm">Call +254 112 771 515</a>
+    </div>
+  </div>
+</div>
+</template>
+
+<!-- ═══ SERVICES ═══ -->
+<template id="t-services">
+<style>
+.sv-hero{background:var(--sage-dd);padding:140px 0 72px;position:relative;overflow:hidden}
+.sv-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(138,189,175,.12) 0%,transparent 60%)}
+.bc{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:18px;cursor:pointer}
+.bc span{color:var(--sage-xl)}
+.svc-list{display:flex;flex-direction:column;gap:1px;background:var(--border)}
+.svc-row{background:var(--warm);display:grid;grid-template-columns:320px 1fr 180px;align-items:start;overflow:hidden;transition:background .2s}
+.svc-row:hover{background:#fff}
+.svc-row-img{height:220px;overflow:hidden}
+.svc-row-img img{transition:transform .5s;filter:saturate(.85)}
+.svc-row:hover .svc-row-img img{transform:scale(1.04);filter:saturate(1)}
+.svc-row-body{padding:32px 36px}
+.svc-row-name{font-family:var(--font-h);font-size:26px;font-weight:600;color:var(--ink);margin-bottom:8px}
+.svc-row-desc{color:var(--slate);font-size:14px;line-height:1.8;margin-bottom:16px}
+.svc-row-tags{display:flex;flex-wrap:wrap;gap:6px}
+.svc-tag{font-size:10px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;padding:3px 10px;border-radius:3px;background:var(--sage-2);color:var(--sage-d)}
+.svc-row-cta{padding:32px 24px;display:flex;align-items:flex-start;justify-content:flex-end}
+@media(max-width:900px){
+  .svc-row{grid-template-columns:1fr}
+  .svc-row-img{height:240px}
+  .svc-row-cta{padding:0 24px 24px}
+}
+</style>
+<div class="sv-hero">
+  <div class="container" style="position:relative;z-index:1">
+    <div class="bc" onclick="go('home')">Home / <span>Services</span></div>
+    <div class="eyebrow"><div class="ey-line" style="background:var(--sage-xl)"></div><div class="ey-txt" style="color:var(--sage-xl)">What We Offer</div></div>
+    <h1 style="font-family:var(--font-h);font-size:clamp(48px,6vw,80px);font-weight:600;color:#fff;line-height:.95;margin:10px 0 14px">Our <em style="font-style:italic;color:var(--sage-xl)">Services</em></h1>
+    <p style="color:rgba(255,255,255,.6);font-size:16px;max-width:500px;line-height:1.85">Comprehensive physiotherapy and rehabilitation for every condition — delivered by specialist clinicians with genuine care.</p>
+  </div>
+</div>
+<section style="background:var(--warm);padding:72px 0">
+  <div class="container">
+    <div class="svc-list fu">
+      <div class="svc-row">
+        <div class="svc-row-img"><img loading="lazy" src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80&fit=crop" alt="Manual therapy"/></div>
+        <div class="svc-row-body">
+          <div class="svc-row-name">Manual Therapy & Manipulation</div>
+          <div class="svc-row-desc">Skilled hands-on techniques including joint mobilisation, manipulation, and soft tissue work to relieve pain and restore movement. Effective for back pain, neck pain, and joint conditions.</div>
+          <div class="svc-row-tags"><span class="svc-tag">Back Pain</span><span class="svc-tag">Neck Pain</span><span class="svc-tag">Joint Stiffness</span></div>
+        </div>
+        <div class="svc-row-cta"><button class="btn-sage" onclick="go('contact')" style="font-size:12px;padding:11px 20px">Book →</button></div>
+      </div>
+      <div class="svc-row">
+        <div class="svc-row-img"><img loading="lazy" src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80&fit=crop" alt="Sports rehab"/></div>
+        <div class="svc-row-body">
+          <div class="svc-row-name">Sports Rehabilitation</div>
+          <div class="svc-row-desc">Evidence-based treatment and structured return-to-sport programmes for athletes and active individuals. From acute injuries to chronic conditions — we get you back performing safely.</div>
+          <div class="svc-row-tags"><span class="svc-tag">ACL Injuries</span><span class="svc-tag">Muscle Tears</span><span class="svc-tag">Tendon Issues</span></div>
+        </div>
+        <div class="svc-row-cta"><button class="btn-sage" onclick="go('contact')" style="font-size:12px;padding:11px 20px">Book →</button></div>
+      </div>
+      <div class="svc-row">
+        <div class="svc-row-img"><img loading="lazy" src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&q=80&fit=crop" alt="Neurological rehab"/></div>
+        <div class="svc-row-body">
+          <div class="svc-row-name">Neurological Rehabilitation</div>
+          <div class="svc-row-desc">Specialist therapy for stroke survivors, Parkinson's patients, and those with neurological injuries. Focused on restoring mobility, balance, coordination, and independence.</div>
+          <div class="svc-row-tags"><span class="svc-tag">Stroke</span><span class="svc-tag">Parkinson's</span><span class="svc-tag">Balance Disorders</span></div>
+        </div>
+        <div class="svc-row-cta"><button class="btn-sage" onclick="go('contact')" style="font-size:12px;padding:11px 20px">Book →</button></div>
+      </div>
+      <div class="svc-row">
+        <div class="svc-row-img"><img loading="lazy" src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=600&q=80&fit=crop" alt="Cardiac rehab"/></div>
+        <div class="svc-row-body">
+          <div class="svc-row-name">Cardiac & Pulmonary Rehabilitation</div>
+          <div class="svc-row-desc">Carefully designed rehabilitation programmes following heart surgery, cardiac events, or respiratory conditions. We coordinate with your medical team to ensure safe, progressive recovery.</div>
+          <div class="svc-row-tags"><span class="svc-tag">Post-Cardiac Surgery</span><span class="svc-tag">Heart Failure</span><span class="svc-tag">Respiratory Conditions</span></div>
+        </div>
+        <div class="svc-row-cta"><button class="btn-sage" onclick="go('contact')" style="font-size:12px;padding:11px 20px">Book →</button></div>
+      </div>
+      <div class="svc-row">
+        <div class="svc-row-img"><img loading="lazy" src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80&fit=crop" alt="Post-surgery"/></div>
+        <div class="svc-row-body">
+          <div class="svc-row-name">Post-Surgical Rehabilitation</div>
+          <div class="svc-row-desc">Structured recovery following joint replacements, spinal surgery, or any operation affecting movement. We work in close coordination with your surgeon's team throughout.</div>
+          <div class="svc-row-tags"><span class="svc-tag">Hip Replacement</span><span class="svc-tag">Knee Replacement</span><span class="svc-tag">Spinal Surgery</span></div>
+        </div>
+        <div class="svc-row-cta"><button class="btn-sage" onclick="go('contact')" style="font-size:12px;padding:11px 20px">Book →</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+</template>
+
+<!-- ═══ ABOUT ═══ -->
+<template id="t-about">
+<style>
+.ab-hero{background:var(--sage-dd);padding:140px 0 72px;position:relative;overflow:hidden}
+.ab-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 70% 50%,rgba(138,189,175,.1) 0%,transparent 60%)}
+.bc{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:18px;cursor:pointer}
+.bc span{color:var(--sage-xl)}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tc{background:#fff;border:1.5px solid var(--border);border-radius:8px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.tc:hover{transform:translateY(-4px);box-shadow:0 8px 32px rgba(28,46,40,.08)}
+.tc-photo{height:280px;overflow:hidden}
+.tc-photo img{transition:transform .5s}
+.tc:hover .tc-photo img{transform:scale(1.04)}
+.tc-body{padding:22px 24px}
+.tc-name{font-family:var(--font-h);font-size:22px;font-weight:600;color:var(--ink);margin-bottom:3px}
+.tc-role{font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--sage)}
+.tc-bio{font-size:13px;color:var(--slate);line-height:1.65;margin-top:8px}
+.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}
+.val-card{background:var(--warm);border:1.5px solid var(--border);border-radius:8px;padding:28px;text-align:center}
+.val-icon{font-size:32px;margin-bottom:14px}
+.val-name{font-family:var(--font-h);font-size:20px;font-weight:600;color:var(--ink);margin-bottom:6px}
+.val-desc{font-size:13px;color:var(--slate);line-height:1.65}
+@media(max-width:900px){
+  .team-grid{grid-template-columns:1fr 1fr}
+  .values-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:580px){
+  .team-grid{grid-template-columns:1fr}
+  .values-grid{grid-template-columns:1fr}
+}
+</style>
+<div class="ab-hero">
+  <div class="container" style="position:relative;z-index:1">
+    <div class="bc" onclick="go('home')">Home / <span>About</span></div>
+    <div class="eyebrow"><div class="ey-line" style="background:var(--sage-xl)"></div><div class="ey-txt" style="color:var(--sage-xl)">Our Story</div></div>
+    <h1 style="font-family:var(--font-h);font-size:clamp(48px,6vw,80px);font-weight:600;color:#fff;line-height:.95;margin:10px 0 14px">About <em style="font-style:italic;color:var(--sage-xl)">Revive</em></h1>
+    <p style="color:rgba(255,255,255,.6);font-size:16px;max-width:520px;line-height:1.85">We're a specialist physiotherapy clinic at Park Medical Centre, Parklands — dedicated to delivering the highest standard of rehabilitation in Nairobi.</p>
+  </div>
+</div>
+<section class="sp" style="background:var(--warm)">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start" class="fu">
+      <div>
+        <div class="eyebrow"><div class="ey-line"></div><div class="ey-txt">Our Mission</div></div>
+        <h2 class="sec-h2">Changing lives through<br/><em>exceptional care</em></h2>
+        <p class="sec-p" style="margin-bottom:16px">Revive Physiotherapy was built on the belief that every person deserves truly personalised rehabilitation — not a one-size-fits-all approach. Our globally trained team brings together deep clinical expertise and genuine warmth to create an environment where patients feel heard, supported, and truly cared for.</p>
+        <p class="sec-p" style="margin-bottom:16px">Located within Park Medical Centre in Parklands, we benefit from being part of a full multidisciplinary medical facility — meaning you get seamless, coordinated care when you need it.</p>
+        <p class="sec-p" style="margin-bottom:28px">Our patients consistently report that Revive changed how they thought about physiotherapy — not a chore, but a genuine path to transformation.</p>
+        <button class="btn-sage" onclick="go('contact')">Book an Assessment →</button>
+      </div>
+      <div>
+        <div style="background:var(--sage-3);border:1.5px solid var(--border);border-radius:8px;padding:32px;margin-bottom:20px">
+          <div style="font-family:var(--font-h);font-size:38px;font-weight:600;color:var(--sage);line-height:1">4.9★</div>
+          <div style="font-size:13px;color:var(--slate);margin-top:4px">Based on 122 Google reviews</div>
+        </div>
+        <div style="background:var(--sage-3);border:1.5px solid var(--border);border-radius:8px;padding:32px;margin-bottom:20px">
+          <div style="font-family:var(--font-h);font-size:38px;font-weight:600;color:var(--sage);line-height:1">Park Medical</div>
+          <div style="font-size:13px;color:var(--slate);margin-top:4px">3rd Floor, PMC · Parklands, Nairobi</div>
+        </div>
+        <div style="background:var(--sage-3);border:1.5px solid var(--border);border-radius:8px;padding:32px">
+          <div style="font-family:var(--font-h);font-size:38px;font-weight:600;color:var(--sage);line-height:1">NHIF & Insurance</div>
+          <div style="font-size:13px;color:var(--slate);margin-top:4px">Major medical covers accepted — call to confirm</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section style="background:var(--sage-3);padding:72px 0">
+  <div class="container">
+    <div class="fu" style="margin-bottom:36px">
+      <div class="eyebrow"><div class="ey-line"></div><div class="ey-txt">Our Team</div></div>
+      <h2 class="sec-h2">The people behind<br/><em>your recovery</em></h2>
+    </div>
+    <div class="team-grid">
+      <div class="tc fu"><div class="tc-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=500&q=80&fit=crop&crop=faces" alt="Dr. Riddhi"/></div><div class="tc-body"><div class="tc-name">Dr. Riddhi</div><div class="tc-role">Senior Physiotherapist</div><div class="tc-bio">Specialising in musculoskeletal conditions, post-surgical rehab, and complex injury management. Known for patient answers and deep clinical knowledge.</div></div></div>
+      <div class="tc fu d1"><div class="tc-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=500&q=80&fit=crop&crop=faces" alt="Michelle"/></div><div class="tc-body"><div class="tc-name">Michelle</div><div class="tc-role">Physiotherapist</div><div class="tc-bio">Expert in neurological rehabilitation and cardiac recovery programmes. Warmly regarded by patients for her attentive, supportive approach to care.</div></div></div>
+      <div class="tc fu d2"><div class="tc-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=500&q=80&fit=crop&crop=faces" alt="Mercy"/></div><div class="tc-body"><div class="tc-name">Mercy</div><div class="tc-role">Physiotherapist & Rehab Specialist</div><div class="tc-bio">Passionate about sports rehabilitation and helping patients return to active lives. Combines technical excellence with a deeply caring manner.</div></div></div>
+    </div>
+  </div>
+</section>
+</template>
+
+<!-- ═══ CONTACT ═══ -->
+<template id="t-contact">
+<style>
+.ct-hero{background:var(--sage-dd);padding:140px 0 72px;position:relative;overflow:hidden}
+.ct-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 70% 30%,rgba(138,189,175,.1) 0%,transparent 60%)}
+.bc{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:18px;cursor:pointer}
+.bc span{color:var(--sage-xl)}
+.ct-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.ct-info{background:var(--sage);padding:64px 52px}
+.ct-form{background:var(--sage-3);padding:64px 52px}
+.form-sub{width:100%;background:var(--sage);color:#fff;border:none;padding:14px;font-family:var(--font-b);font-size:13px;font-weight:600;border-radius:4px;cursor:pointer;transition:background .2s;margin-top:6px}
+.form-sub:hover{background:var(--sage-d)}
+.faq-list{border:1.5px solid var(--border);border-radius:8px;overflow:hidden;background:#fff;margin-top:32px}
+.faq-it{border-bottom:1px solid var(--border)}.faq-it:last-child{border-bottom:none}
+.faq-q{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;cursor:pointer;transition:background .2s}
+.faq-q:hover{background:var(--sage-3)}
+.faq-qt{font-size:14px;font-weight:500;color:var(--ink)}
+.faq-qi{color:var(--sage);font-size:22px;font-weight:300;transition:transform .3s;line-height:1}
+.faq-it.open .faq-qi{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 22px 18px;color:var(--slate);font-size:13px;line-height:1.75;border-left:3px solid var(--sage);margin:0 22px 18px}
+.faq-it.open .faq-a{display:block}
+@media(max-width:768px){
+  .ct-grid{grid-template-columns:1fr}
+  .ct-info,.ct-form{padding:44px 28px}
+}
+</style>
+<div class="ct-hero">
+  <div class="container" style="position:relative;z-index:1">
+    <div class="bc" onclick="go('home')">Home / <span>Book Assessment</span></div>
+    <div class="eyebrow"><div class="ey-line" style="background:var(--sage-xl)"></div><div class="ey-txt" style="color:var(--sage-xl)">Get In Touch</div></div>
+    <h1 style="font-family:var(--font-h);font-size:clamp(48px,6vw,80px);font-weight:600;color:#fff;line-height:.95;margin:10px 0 14px">Book your <em style="color:var(--sage-xl)">assessment</em></h1>
+    <p style="color:rgba(255,255,255,.6);font-size:16px;max-width:500px;line-height:1.85">Your recovery begins with a single appointment. Book today and we'll build your personalised rehabilitation plan.</p>
+  </div>
+</div>
+<div class="ct-grid">
+  <div class="ct-info">
+    <h2 style="font-family:var(--font-h);font-size:36px;font-weight:600;color:#fff;margin-bottom:12px">We're ready when you are</h2>
+    <p style="color:rgba(255,255,255,.8);font-size:15px;line-height:1.85;margin-bottom:36px">Book your initial assessment and meet with one of our specialist physiotherapists. We'll listen carefully, assess thoroughly, and outline your path to recovery.</p>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <div><div style="font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.55)">Location</div><div style="font-size:14px;color:#fff;margin-top:4px">3rd Floor, Park Medical Centre (PMC), Parklands, Nairobi</div></div>
+      <div><div style="font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.55)">Phone / WhatsApp</div><div style="font-size:14px;color:#fff;margin-top:4px">+254 112 771 515</div></div>
+      <div><div style="font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.55)">Opening Hours</div><div style="font-size:14px;color:#fff;margin-top:4px">Mon – Fri: 8:00 AM – 5:00 PM<br/>Saturday: 8:00 AM – 5:00 PM<br/>Sunday: Closed</div></div>
+      <div><div style="font-size:9px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.55)">Insurance</div><div style="font-size:14px;color:#fff;margin-top:4px">NHIF and most major medical covers accepted. Contact us to confirm.</div></div>
+    </div>
+    <div style="margin-top:36px;padding-top:24px;border-top:1px solid rgba(255,255,255,.2)">
+      <a href="https://wa.me/254112771515" target="_blank" style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25);padding:11px 22px;font-family:var(--font-b);font-size:12px;font-weight:600;border-radius:3px;text-decoration:none">WhatsApp Us →</a>
+    </div>
+  </div>
+  <div class="ct-form">
+    <h3 style="font-family:var(--font-h);font-size:30px;font-weight:600;color:var(--ink);margin-bottom:24px">Book Your Assessment</h3>
+    <form id="bkForm">
+      <div class="fr2">
+        <div class="fg"><label>Full Name</label><input type="text" placeholder="Your name" required/></div>
+        <div class="fg"><label>Phone / WhatsApp</label><input type="tel" placeholder="+254 7XX XXX XXX" required/></div>
+      </div>
+      <div class="fg"><label>Condition / Reason for Visit</label>
+        <select>
+          <option value="">Select your main concern...</option>
+          <optgroup label="Common Conditions">
+            <option>Back Pain or Neck Pain</option>
+            <option>Sports Injury</option>
+            <option>Post-Surgical Recovery</option>
+            <option>Stroke Rehabilitation</option>
+            <option>Cardiac / Pulmonary Rehab</option>
+            <option>Joint Pain or Stiffness</option>
+            <option>Sciatica or Nerve Pain</option>
+          </optgroup>
+          <optgroup label="Other">
+            <option>Neurological Condition</option>
+            <option>Elderly / Falls Prevention</option>
+            <option>Women's Health Physiotherapy</option>
+            <option>Not sure — need assessment</option>
+          </optgroup>
+        </select>
+      </div>
+      <div class="fr2">
+        <div class="fg"><label>Preferred Date</label><input type="date"/></div>
+        <div class="fg"><label>Preferred Time</label><input type="time" min="08:00" max="17:00"/></div>
+      </div>
+      <div class="fg"><label>Brief Description</label><textarea rows="3" placeholder="Tell us about your condition, how long you've had it, and any previous treatment..."></textarea></div>
+      <button type="submit" class="form-sub">Request Assessment →</button>
+      <p style="text-align:center;font-size:12px;color:var(--mist);margin-top:10px">We confirm within 1 hour during business hours</p>
+    </form>
+    <div class="faq-list">
+      <div class="faq-it"><div class="faq-q"><span class="faq-qt">Do I need a doctor's referral?</span><span class="faq-qi">+</span></div><div class="faq-a">No referral needed. You can book directly. If you have a referral or medical reports, please bring them as they help our assessment.</div></div>
+      <div class="faq-it"><div class="faq-q"><span class="faq-qt">Do you accept insurance?</span><span class="faq-qi">+</span></div><div class="faq-a">Yes — NHIF and most major private medical covers are accepted. Contact us before your appointment to confirm your specific cover.</div></div>
+      <div class="faq-it"><div class="faq-q"><span class="faq-qt">How long is the first appointment?</span><span class="faq-qi">+</span></div><div class="faq-a">Your initial assessment typically takes 45–60 minutes. We'll conduct a thorough evaluation and explain our findings and recommended treatment plan.</div></div>
+    </div>
+  </div>
+</div>
+</template>
+
+<!-- ═══ FOOTER ═══ -->
+<template id="t-footer">
+<footer>
+  <div class="container">
+    <div class="ft-grid fu">
+      <div>
+        <div class="ft-logo-name">Revive</div>
+        <div class="ft-logo-tag">Physiotherapy & Rehab · Nairobi</div>
+        <p class="ft-desc">Specialist physiotherapy at Park Medical Centre, Parklands, Nairobi. Globally trained therapists. Rated 4.9 stars. NHIF & insurance accepted.</p>
+      </div>
+      <div class="ft-col"><h4>Navigate</h4><ul><li><a onclick="go('home')">Home</a></li><li><a onclick="go('services')">Services</a></li><li><a onclick="go('about')">About Us</a></li><li><a onclick="go('contact')">Book Assessment</a></li></ul></div>
+      <div class="ft-col"><h4>Services</h4><ul><li>Manual Therapy</li><li>Sports Rehabilitation</li><li>Neurological Rehab</li><li>Cardiac Rehab</li><li>Post-Surgical Recovery</li></ul></div>
+      <div class="ft-col"><h4>Find Us</h4><ul><li>3rd Floor, PMC, Parklands</li><li><a href="tel:+254112771515">+254 112 771 515</a></li><li>Mon–Sat: 8am–5pm</li><li><a href="https://wa.me/254112771515" target="_blank">WhatsApp Us</a></li></ul></div>
+    </div>
+    <div class="ft-bot">
+      <p>© 2025 Revive Physiotherapy. All rights reserved.</p>
+      <p class="ft-credit">✦ Demo built by Visuoscope Limited</p>
+    </div>
+  </div>
+</footer>
+</template>
+
+<script>
+let cur='home';const app=document.getElementById('app');
+function go(page){
+  if(page===cur&&app.innerHTML){window.scrollTo({top:0,behavior:'smooth'});return}
+  app.classList.add('fading');
+  setTimeout(()=>{
+    cur=page;const tpl=document.getElementById('t-'+page);const ft=document.getElementById('t-footer');
+    if(!tpl)return;app.innerHTML=tpl.innerHTML+ft.innerHTML;app.classList.remove('fading');
+    window.scrollTo({top:0,behavior:'instant'});updateNav();initPage(page);revealImgs();
+  },200);
+}
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('solid',window.scrollY>50||cur!=='home'));
+document.getElementById('hbg').addEventListener('click',()=>nav.classList.toggle('open'));
+function updateNav(){
+  document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active'));
+  const m={home:0,services:1,about:2,contact:3};const links=document.querySelectorAll('.nav-links a');
+  if(links[m[cur]])links[m[cur]].classList.add('active');
+  if(cur==='home')nav.classList.toggle('solid',window.scrollY>50);else nav.classList.add('solid');
+}
+function initPage(page){
+  setTimeout(()=>{
+    const obs=new IntersectionObserver((entries)=>{entries.forEach((e,i)=>{if(e.isIntersecting)setTimeout(()=>e.target.classList.add('vis'),i*80)});},{threshold:.07});
+    document.querySelectorAll('.fu').forEach(el=>obs.observe(el));
+  },50);
+  if(page==='contact'){
+    document.querySelectorAll('.faq-q').forEach(q=>{q.addEventListener('click',function(){const it=this.parentElement;const was=it.classList.contains('open');document.querySelectorAll('.faq-it').forEach(i=>i.classList.remove('open'));if(!was)it.classList.add('open');});});
+    const form=document.getElementById('bkForm');
+    if(form)form.addEventListener('submit',function(e){e.preventDefault();const btn=this.querySelector('button[type="submit"]');btn.textContent='✓ Assessment request received — we\'ll confirm your appointment shortly';btn.style.background='#3a6358';btn.disabled=true;});
+  }
+}
+function revealImgs(){
+  setTimeout(()=>{document.querySelectorAll('img').forEach(img=>{img.style.transition='opacity .4s';if(img.complete)img.style.opacity='1';else{img.style.opacity='0';img.onload=()=>img.style.opacity='1'}});},80);
+}
+go('home');
+</script>
+</body>
+</html>
